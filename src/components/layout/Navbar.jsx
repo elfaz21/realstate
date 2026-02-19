@@ -57,7 +57,9 @@ const Navbar = () => {
                                 {link.name}
                             </Link>
                         ))}
-                        <Button size="sm" variant="primary">Get Started</Button>
+                        <Link to="/properties">
+                            <Button size="sm" variant="primary">Get Started</Button>
+                        </Link>
                     </div>
 
                     {/* Mobile Menu Button */}
@@ -90,7 +92,9 @@ const Navbar = () => {
                                 </Link>
                             ))}
                             <div className="pt-4 px-4">
-                                <Button className="w-full" variant="primary">Get Started</Button>
+                                <Link to="/properties">
+                                    <Button className="w-full" variant="primary">Get Started</Button>
+                                </Link>
                             </div>
                         </div>
                     </motion.div>

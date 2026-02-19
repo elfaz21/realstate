@@ -150,12 +150,16 @@ const Home = () => {
                         Join thousands of satisfied clients who have found their perfect property with AddisHomes.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <Button variant="primary" className="bg-white text-orange-600 hover:bg-gray-100 shadow-none">
-                            Browse Properties
-                        </Button>
-                        <Button variant="outline" className="border-white text-white hover:bg-white/10 hover:text-white">
-                            Contact an Agent
-                        </Button>
+                        <Link to="/properties">
+                            <Button variant="primary" className="bg-white !text-orange-600 hover:bg-gray-100 shadow-none border-none">
+                                Browse Properties
+                            </Button>
+                        </Link>
+                        <Link to="/contact">
+                            <Button variant="outline" className="border-white text-white hover:bg-white/10 hover:text-white">
+                                Contact an Agent
+                            </Button>
+                        </Link>
                     </div>
                 </div>
             </section>
